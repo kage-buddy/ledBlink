@@ -1,5 +1,7 @@
-void setup() {
-  // put your setup code here, to run once:
+int ledPin = 30;
+
+void setup() 
+  pinMode(ledPin, OUTPUT);
 
 }
 
